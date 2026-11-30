@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Canteen</title>
+ 
+    <style>
+         body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #F6F4E8;
+            color: #333333;
+        }
+ 
+        header {
+            background-color: #52796F;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+ 
+        .banner {
+            width: 90%;
+            max-width: 600px;
+            height: 300px;
+            display: block;
+            margin: 20px auto;
+            object-fit: contain;
+        }
+ 
+        nav {
+            background-color: #354F52;
+            text-align: center;
+            padding: 15px;
+        }
+ 
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+ 
+        nav a:hover {
+            color: #CAD2C5;
+        }
+ 
+        .hero {
+            background-color: #CAD2C5;
+            text-align: center;
+            padding: 40px 20px;
+        }
+ 
+        .hero h2 {
+            color: #354F52;
+        }
+ 
+        button {
+            background-color: #84A98C;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+ 
+        button:hover {
+            background-color: #52796F;
+        }
+ 
+        .menu {
+            padding: 30px 20px;
+            text-align: center;
+        }
+ 
+        .menu h2 {
+            color: #52796F;
+        }
+ 
+        .food-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            max-width: 800px;
+            margin: auto;
+        }
+ 
+        .food-card {
+            background-color: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+ 
+        .food-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+ 
+        .food-card h3 {
+            color: #354F52;
+        }
+ 
+        .food-card p {
+            color: #C46A45;
+            font-size: 20px;
+            font-weight: bold;
+        }
+ 
+        .about {
+            background-color: #CAD2C5;
+            padding: 50px 30px;
+            text-align: center;
+        }
+ 
+        .about h2 {
+            color: #354F52;
+        }
+ 
+        .about p {
+            line-height: 1.8;
+        }
+ 
+        .contact {
+            padding: 40px 20px;
+            text-align: center;
+        }
+ 
+        .contact h2 {
+            color: #52796F;
+        }
+ 
+        footer {
+            background-color: #2F3E46;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+ 
+<body>
+ 
+    <img class="banner"
+    src="Colorful Playful Illustrative School Cafeteria Banner.png"
+    alt="School Canteen">
+ 
+    <header>
+        <h1>🍔 School Canteen</h1>
+        <p>Enjoy tasty food with us!</p>
+    <nav>
+        <a href="Intro.html">Home</a>
+        <a href="Menu.html">Food Menu</a>
+        <a href="healthy_choices.html">Healthy Choices</a>
+        <a href="feed_back.html">Register</a>
+    </nav>
+ </header>
+    <section class="hero" id="home">
+        <h2>Welcome to Our School Canteen!</h2>
+        <p>We have delicious food and fresh drinks for everyone.</p>
+ 
+        <button onclick="document.getElementById('menu').scrollIntoView()">
+            View Menu
+        </button>
+    </section>
+ 
+    <section class="menu" id="menu">
+        <h2>🍕 Our Food Menu</h2>
+ 
+        <div class="food-container">
+ 
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400" alt="Pizza">
+                <h3>Pizza</h3>
+                <p>20000 MMK</p>
+                <button>Order Now</button>
+            </div>
+ 
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400" alt="Burger">
+                <h3>Burger</h3>
+                <p>5000 MMK</p>
+                <button>Order Now</button>
+            </div>
+ 
+            <div class="food-card">
+                <img src="https://i.pinimg.com/1200x/70/53/37/70533793683a3e6c07753fe0f36e4c60.jpg" alt="Fried Rice">
+                <h3>Fried Rice</h3>
+                <p>7500 MMK</p>
+                <button>Order Now</button>
+            </div>
+ 
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?w=400" alt="Juice">
+                <h3>Fresh Juice</h3>
+                <p>1500 MMK</p>
+                <button>Order Now</button>
+            </div>
+ 
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=400" alt="Sandwich">
+                <h3>Sandwich</h3>
+                <p>3000 MMK</p>
+                <button>Order Now</button>
+            </div>
+ 
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=400" alt="Chicken Noodle">
+                <h3>Chicken Noodle</h3>
+                <p>3500 MMK</p>
+                <button>Order Now</button>
+            </div>
+ 
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=400" alt="French Fries">
+                <h3>French Fries</h3>
+                <p>2500 MMK</p>
+                <button>Order Now</button>
+            </div>
+ 
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400" alt="Ice Cream">
+                <h3>Ice Cream</h3>
+                <p>1500 MMK</p>
+                <button>Order Now</button>
+            </div>
+             <div class="food-card">
+            <img src="https://i.pinimg.com/1200x/04/1a/fa/041afa2d9193a28b61f487aa0b0c7d0c.jpg" alt="salad">
+            <h3>Salad</h3>
+            <p>4000</p>
+            <button>Order now</button>
+        </div>
+
+        </div>
+    </section>
+ 
+    <section class="about" id="about">
+        <h2>About Our Canteen</h2>
+ 
+        <p>
+            Our school canteen is a nice place for students and teachers
+            to enjoy their meals. We sell many kinds of food and drinks,
+            including pizza, burgers, fried rice, sandwiches and juice.
+            We try our best to make fresh and tasty food at good prices.
+            We also keep our canteen clean so everyone can enjoy their food.
+        </p>
+    </section>
+ 
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+ 
+        <p>Email: schoolcanteen_edusn@gmail.com</p>
+        <p>Phone: 09-123456789</p>
+        <p>Opening Hours: 8:00 AM - 12:00 PM</p>
+    </section>
+ 
+    <footer>
+        <p>© 2026 School Canteen</p>
+        <p>Thank you for visiting!</p>
+    </footer>
+ 
+</body>
+</html>

@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+ 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edu Bites - Healthy Choices</title>
+ 
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+ 
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fffef5;
+            color: #333333;
+        }
+        /* HEADER */
+        header {
+            background-color: #0c340e;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+ 
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+ 
+        nav {
+            margin-top: 15px;
+        }
+ 
+        nav a {
+            display: inline-block;
+            color: white;
+            text-decoration: none;
+            padding: 8px 16px;
+            margin: 5px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+ 
+        nav a:hover {
+            background-color: #889a2f;
+        }
+        .section {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+ 
+        .section h2 {
+            color: #a8a000;
+            border-bottom: 2px solid #b6a812;
+            padding-bottom: 10px;
+        }
+ 
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 20px;
+        }
+ 
+        .card {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            width: 250px;
+            text-align: center;
+            border-top: 5px solid #afb144;
+        }
+ 
+        .card h3 {
+            margin-top: 0;
+            color: #a8a000;
+        }
+ 
+        .card p {
+            font-size: 0.95rem;
+            color: #666;
+            line-height: 1.5;
+        }
+ 
+        /* FOOD PHOTO GALLERY */
+        .gallery-section {
+            max-width: 850px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+ 
+        .gallery-section h2 {
+            text-align: center;
+            color: #a8a000;
+            margin-bottom: 30px;
+        }
+ 
+        .menu-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+        }
+ 
+        .food-card {
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+            padding: 25px;
+            text-align: center;
+        }
+ 
+        .food-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+ 
+        .food-card h3 {
+            color: #405b45;
+            font-size: 20px;
+            margin-top: 15px;
+        }
+ 
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #333;
+            color: white;
+            margin-top: 40px;
+        }
+ 
+       
+           
+            header h1 {
+                font-size: 2rem;
+            }
+ 
+            nav a {
+                padding: 7px;
+                font-size: 14px;
+            }
+       
+        .banner {
+            width: 90%;
+            max-width: 600px;
+            height: 300px;
+            display: block;
+            margin: 20px auto;
+            object-fit: contain;
+        }
+    </style>
+</head>
+ 
+<body>
+    <img class=banner src="Colorful Playful Illustrative School Cafeteria Banner.png" alt="">
+ 
+<header>
+    <h1>School Canteen</h1>
+ 
+    <nav>
+        <a href="Intro.html">Home</a>
+        <a href="Menu.html">Food Menu</a>
+        <a href="healthy_choices.html">Healthy Choices</a>
+        <a href="feed_back.html">Register</a>
+    </nav>
+</header>
+ 
+<!-- HEALTHY FOOD CHOICES -->
+ 
+<section class="section">
+ 
+    <h2>Healthy Food Choices 🥗</h2>
+ 
+    <p>Here are some healthy food choices for students.</p>
+ 
+    <div class="healthy-container">
+         <div class="card">
+            <h3>Salad</h3>
+            <p>Leafy greens like spinach and lettuce provide freshness and important nutrients.</p>
+        </div>
+ 
+        <div class="card">
+            <h3>Fruit Juice</h3>
+            <p>Sweet, sour and cold, a balance of sweet and sour, refreshing.</p>
+        </div>
+ 
+        <div class="card">
+            <h3>Fried Rice</h3>
+            <p>A warm mix of rice, vegetables, eggs and delicious seasonings.</p>
+        </div>
+ 
+        <div class="card">
+            <h3>Chinese Dumpling</h3>
+            <p>Tender dumplings Steamed.</p>
+        </div>
+ 
+    </div>
+</section>
+ 
+<!-- FOOD PHOTO GALLERY -->
+ 
+<section class="gallery-section">
+ 
+    <h2>🍽️ Our Food Gallery</h2>
+ 
+    <div class="menu-container">
+ 
+        <div class="food-card">
+            <img src="https://i.pinimg.com/1200x/04/1a/fa/041afa2d9193a28b61f487aa0b0c7d0c.jpg" alt="salad">
+            <h3>Salad</h3>
+        </div>
+ 
+ 
+        <div class="food-card">
+            <img src="https://i.pinimg.com/1200x/70/53/37/70533793683a3e6c07753fe0f36e4c60.jpg" alt="Fried Rice">
+            <h3>Fried Rice</h3>
+        </div>
+ 
+        <div class="food-card">
+            <img src="https://i.pinimg.com/736x/82/48/a7/8248a7a31220c1936edffcfcf6d6ebf5.jpg" alt="Fruit juice">
+            <h3>Fruit Juice</h3>
+        </div>
+ 
+        <div class="food-card">
+            <img src="https://i.pinimg.com/1200x/64/21/bc/6421bcf01e098e100cc51e968c3eda08.jpg" alt="Chicken Noodle">
+            <h3>Dumpling</h3>
+        </div>
+ 
+    </div>
+</section>
+ 
+<footer>
+    2026 Edusn International school canteen
+</footer>
+ 
+</body>
+</html>
